@@ -302,7 +302,7 @@ class App(tk.Tk):
                 self.status_var.set(f"AWAITING CLIENT INJECTION... {i}")
                 time.sleep(1)
 
-            client_compat = os.path.join(steam_root, f"steamapps/compatdata/{APPID}_2")
+            client_compat = main_compat
             self.launch_instance("Client", steam_root, proton_path, game_exe, preloader, client_compat, doorstop_args, dll_name)
 
             self.reset_ui("SYSTEMS OPERATIONAL.")

@@ -36,7 +36,7 @@ chmod +x repo-dual-launcher
 ## What this does
 
 * Launches two R.E.P.O. instances (Host and Client)
-* Uses separate Proton prefixes to avoid prefix locking
+* Runs both instances in the same Proton prefix so the Local Multiplayer mod can share its lobby data between them
 * Injects Doorstop and BepInEx from the Gale profile for both instances
 * Prevents Unity from launching UnityCrashHandler instead of the game
 * Does not require BepInEx inside the Steam game directory
